@@ -1,0 +1,6 @@
+{
+  "name": "Simple Blogging Platform",
+  "description": "A full-featured blogging platform where users can create, read, update, and manage blog posts with an Express backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
